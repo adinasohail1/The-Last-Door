@@ -2,7 +2,15 @@
 
 A 2D escape room puzzle game written in C++ with SFML 3. You are locked in a room: solve four puzzles about Object-Oriented Programming, open the treasure chest, take the key and escape.
 
+![Title screen](screenshots/title.png)
 
+## Screenshots
+
+| The letter | The room |
+|:---:|:---:|
+| ![Letter screen](screenshots/letter.png) | ![Room](screenshots/room.png) |
+
+![Puzzle dialog](screenshots/puzzle.png)
 
 ## Features
 
